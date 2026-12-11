@@ -1,8 +1,8 @@
 # AI-Assisted Inventory Routing & Concurrency Engine (LookUp)
 
-**Role:** Lead Developer & Operations Specialist  
+**Role:** Warehouse Supervisor  
 **Timeline:** Peak Season 2025  
-*(Note: Code and data have been sanitized/redacted to protect enterprise confidentiality).*
+*(This is my own rebuild of the tool. It contains no company data.)*
 
 ---
 
